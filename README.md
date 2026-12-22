@@ -1,27 +1,28 @@
-[![arckhe-fgmd — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fgmd/)
-
 # arckhe-fgmd — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-fgmd](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fgmd/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-fgmd/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-fgmd/](https://linnoff88-dev.github.io/arckhe-fgmd/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
-| `ref/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `docs`
+- `index.html`
+- `node_modules`
+- `package-lock.json`
+- `package.json`
+- `ref`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-fgmd/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-fgmd)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-fgmd](https://github.com/linnoff88-dev/arckhe-fgmd)
+ARCKHÉ AI · [arckhe-fgmd](https://github.com/linnoff88-dev/arckhe-fgmd)
